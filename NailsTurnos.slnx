@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="NailsTurnos.BD/NailsTurnos.BD.csproj" />
+  <Project Path="NailsTurnos.Repositorio/NailsTurnos.Repositorio.csproj" />
+  <Project Path="NailsTurnos.Server/NailsTurnos.Server.Client/NailsTurnos.Server.Client.csproj" />
+  <Project Path="NailsTurnos.Server/NailsTurnos.Server/NailsTurnos.Server.csproj" />
+  <Project Path="NailsTurnos.Servicios/NailsTurnos.Servicios.csproj" />
+  <Project Path="NailsTurnos.Shared/NailsTurnos.Shared.csproj" />
+</Solution>

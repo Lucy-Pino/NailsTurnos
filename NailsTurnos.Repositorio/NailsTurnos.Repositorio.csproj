@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NailsTurnos.BD\NailsTurnos.BD.csproj" />
+    <ProjectReference Include="..\NailsTurnos.Shared\NailsTurnos.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
