@@ -7,7 +7,7 @@ namespace NailsTurnos.BD.Datos.Entity
     public class Turno : EntityBase
     {
         public DateTime Fecha { get; set; }
-        public TimeSpan Hora { get; set; }
+        public string Hora { get; set; }
         public string Estado { get; set; }
         public decimal Adelanto { get; set; }
 

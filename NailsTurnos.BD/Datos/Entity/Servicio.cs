@@ -7,10 +7,10 @@ namespace NailsTurnos.BD.Datos.Entity
     public class Servicio : EntityBase
     {
         public string Nombre { get; set; }
-        public int Duracion { get; set; }
+        public string Duracion { get; set; }
         public decimal Precio { get; set; }
 
-        // Un cliente puede tener varios turnos, pero cada turno solo puede tener un cliente
+        //Un servicio puede tener varios turnos, pero cada turno corresponde a un solo servicio
         public List<Turno> Turnos { get; set; }
     }
 }
